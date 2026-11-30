@@ -2,7 +2,7 @@
 
 ## ✅ Implementado
 
-Sistema completo de redirecionamento para o portal **Inema Club** (https://arckhe.club/) com registro de pagamentos e acessos em arquivos.
+Sistema completo de redirecionamento para o portal **Inema Club** (https://linnoff88-dev.github.io/arckhe-APIPXINTER/) com registro de pagamentos e acessos em arquivos.
 
 ---
 
@@ -11,7 +11,7 @@ Sistema completo de redirecionamento para o portal **Inema Club** (https://arckh
 ### 1. 🔗 Link do Portal Após Pagamento
 
 Quando um pagamento é confirmado:
-- ✅ Aparece automaticamente o link para **https://arckhe.club/**
+- ✅ Aparece automaticamente o link para **https://linnoff88-dev.github.io/arckhe-APIPXINTER/**
 - ✅ Botão destacado e atrativo com design profissional
 - ✅ Texto: "🎉 Acesso Liberado ao Portal! 🌐 Acessar Portal Inema Club"
 
@@ -47,7 +47,7 @@ Quando o usuário clica no link do portal:
 - 📅 Data e hora do acesso
 - 🆔 ID da transação
 - 💵 Valor pago
-- 🔗 URL do portal (https://arckhe.club/)
+- 🔗 URL do portal (https://linnoff88-dev.github.io/arckhe-APIPXINTER/)
 - 🌍 Endereço IP do usuário
 - 💻 User Agent (navegador/dispositivo)
 
@@ -71,7 +71,7 @@ Content-Type: application/json
 {
   "success": true,
   "message": "Acesso ao portal registrado",
-  "portal_url": "https://arckhe.club/"
+  "portal_url": "https://linnoff88-dev.github.io/arckhe-APIPXINTER/"
 }
 ```
 
@@ -94,7 +94,7 @@ GET /internal/logs/payments?limit=50
       "nome_pagador": "Maria da Silva",
       "cpf_cnpj": "98765432100",
       "paid_at": "2025-11-12T11:20:58.000Z",
-      "link_final": "https://arckhe.club/"
+      "link_final": "https://linnoff88-dev.github.io/arckhe-APIPXINTER/"
     }
   ]
 }
@@ -116,7 +116,7 @@ GET /internal/logs/accesses?limit=50
       "tipo": "ACESSO_PORTAL",
       "txid": "testeportal001",
       "valor": "49.90",
-      "portal_url": "https://arckhe.club/",
+      "portal_url": "https://linnoff88-dev.github.io/arckhe-APIPXINTER/",
       "ip": "::1",
       "user_agent": "Mozilla/5.0..."
     }
@@ -150,12 +150,12 @@ GET /internal/statistics
 
 **`logs/pagamentos.log`:**
 ```json
-{"timestamp":"2025-11-12T11:20:58.961Z","tipo":"PAGAMENTO_CONFIRMADO","txid":"testeportal001","valor":"49.90","nome_pagador":"Maria da Silva","cpf_cnpj":"98765432100","paid_at":"2025-11-12T11:20:58.000Z","link_final":"https://arckhe.club/"}
+{"timestamp":"2025-11-12T11:20:58.961Z","tipo":"PAGAMENTO_CONFIRMADO","txid":"testeportal001","valor":"49.90","nome_pagador":"Maria da Silva","cpf_cnpj":"98765432100","paid_at":"2025-11-12T11:20:58.000Z","link_final":"https://linnoff88-dev.github.io/arckhe-APIPXINTER/"}
 ```
 
 **`logs/acessos_portal.log`:**
 ```json
-{"timestamp":"2025-11-12T11:21:20.604Z","tipo":"ACESSO_PORTAL","txid":"testeportal001","valor":"49.90","portal_url":"https://arckhe.club/","ip":"::1","user_agent":"curl/8.5.0"}
+{"timestamp":"2025-11-12T11:21:20.604Z","tipo":"ACESSO_PORTAL","txid":"testeportal001","valor":"49.90","portal_url":"https://linnoff88-dev.github.io/arckhe-APIPXINTER/","ip":"::1","user_agent":"curl/8.5.0"}
 ```
 
 ### Formato Legível (visualização humana)
@@ -168,7 +168,7 @@ GET /internal/statistics
 🆔 ID Transação: testeportal001
 👤 Pagador: Maria da Silva
 📄 CPF/CNPJ: 98765432100
-🔗 Link Final: https://arckhe.club/
+🔗 Link Final: https://linnoff88-dev.github.io/arckhe-APIPXINTER/
 ✅ Status: PAGO
 ═══════════════════════════════════════════════════
 ```
@@ -180,7 +180,7 @@ GET /internal/statistics
 📅 Data/Hora: 12/11/2025, 08:21:20
 🆔 Transação: testeportal001
 💵 Valor: R$ 49.90
-🔗 Portal: https://arckhe.club/
+🔗 Portal: https://linnoff88-dev.github.io/arckhe-APIPXINTER/
 🌍 IP: ::1
 ─────────────────────────────────────────────────────
 ```
@@ -210,7 +210,7 @@ Quando o pagamento é confirmado, a interface mostra:
    - Registra acesso via API
    - Mostra notificação: "Abrindo portal..."
    - Aguarda 500ms
-   - Abre https://arckhe.club/ em nova aba
+   - Abre https://linnoff88-dev.github.io/arckhe-APIPXINTER/ em nova aba
 
 ---
 
@@ -383,7 +383,7 @@ grep "txid123" logs/acessos_portal.log
 **O que acontece após o pagamento:**
 
 1. ✅ Pagamento registrado em arquivo
-2. ✅ Link https://arckhe.club/ liberado e exibido
+2. ✅ Link https://linnoff88-dev.github.io/arckhe-APIPXINTER/ liberado e exibido
 3. ✅ Usuário clica no link
 4. ✅ Acesso registrado em arquivo
 5. ✅ Portal aberto em nova aba
@@ -394,5 +394,5 @@ grep "txid123" logs/acessos_portal.log
 ---
 
 **Status:** ✅ 100% Implementado e Testado
-**Link do Portal:** https://arckhe.club/
+**Link do Portal:** https://linnoff88-dev.github.io/arckhe-APIPXINTER/
 **Logs:** Pasta `/logs` do projeto
