@@ -1,3 +1,5 @@
+[![arckhe-apipxinter — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-apipxinter/)
+
 # 🏦 Simulador de API Pix - Banco Inter
 
 Ambiente de simulação completo que reproduz o comportamento da **API Pix do Banco Inter** sem necessidade de conta bancária real.
