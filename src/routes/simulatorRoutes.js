@@ -83,7 +83,7 @@ router.post('/internal/simulate-pay', async (req, res) => {
       nome_pagador: cobranca.nome_pagador,
       cpf_cnpj: cobranca.cpf_cnpj,
       paid_at: new Date(paid_at * 1000).toISOString(),
-      link_final: 'https://linnoff88-dev.github.io/arckhe-APIPXINTER/'
+      link_final: 'https://linnoff88-dev.github.io/arckhe-apipxinter/'
     });
 
     res.json({
@@ -93,7 +93,7 @@ router.post('/internal/simulate-pay', async (req, res) => {
       status: 'PAGA',
       valor_pago: cobranca.valor.toFixed(2),
       paid_at: new Date(paid_at * 1000).toISOString(),
-      link_final: 'https://linnoff88-dev.github.io/arckhe-APIPXINTER/',
+      link_final: 'https://linnoff88-dev.github.io/arckhe-apipxinter/',
       webhook_triggered: webhookCallbacks.length > 0
     });
 
@@ -212,7 +212,7 @@ router.post('/internal/register-portal-access', async (req, res) => {
     logPortalAccess({
       txid: cobranca.txid,
       valor: cobranca.valor.toFixed(2),
-      portal_url: 'https://linnoff88-dev.github.io/arckhe-APIPXINTER/',
+      portal_url: 'https://linnoff88-dev.github.io/arckhe-apipxinter/',
       ip: req.ip || req.headers['x-forwarded-for'] || req.connection.remoteAddress,
       user_agent: req.headers['user-agent']
     });
@@ -220,7 +220,7 @@ router.post('/internal/register-portal-access', async (req, res) => {
     res.json({
       success: true,
       message: 'Acesso ao portal registrado',
-      portal_url: 'https://linnoff88-dev.github.io/arckhe-APIPXINTER/'
+      portal_url: 'https://linnoff88-dev.github.io/arckhe-apipxinter/'
     });
 
   } catch (error) {
