@@ -1,8 +1,8 @@
-# 🌐 Portal Inema Club e Sistema de Logs
+# 🌐 Portal ARCKHÉ AI e Sistema de Logs
 
 ## ✅ Implementado
 
-Sistema completo de redirecionamento para o portal **Inema Club** (https://linnoff88-dev.github.io/arckhe-apipxinter/) com registro de pagamentos e acessos em arquivos.
+Sistema completo de redirecionamento para o portal **ARCKHÉ AI** (https://linnoff88-dev.github.io/arckhe-apipxinter/) com registro de pagamentos e acessos em arquivos.
 
 ---
 
@@ -13,7 +13,7 @@ Sistema completo de redirecionamento para o portal **Inema Club** (https://linno
 Quando um pagamento é confirmado:
 - ✅ Aparece automaticamente o link para **https://linnoff88-dev.github.io/arckhe-apipxinter/**
 - ✅ Botão destacado e atrativo com design profissional
-- ✅ Texto: "🎉 Acesso Liberado ao Portal! 🌐 Acessar Portal Inema Club"
+- ✅ Texto: "🎉 Acesso Liberado ao Portal! 🌐 Acessar Portal ARCKHÉ AI"
 
 ### 2. 📝 Registro de Pagamentos
 
@@ -202,8 +202,8 @@ Quando o pagamento é confirmado, a interface mostra:
 2. **Box do Portal (destaque):**
    - Fundo gradiente azul/roxo
    - Título: "🎉 Acesso Liberado ao Portal!"
-   - Descrição: "Clique no botão abaixo para acessar o portal Inema Club"
-   - Botão branco estilizado: "🌐 Acessar Portal Inema Club →"
+   - Descrição: "Clique no botão abaixo para acessar o portal ARCKHÉ AI"
+   - Botão branco estilizado: "🌐 Acessar Portal ARCKHÉ AI →"
    - Nota: "O acesso será registrado quando você clicar no link"
 
 3. **Comportamento ao Clicar:**
