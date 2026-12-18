@@ -1,4 +1,4 @@
-[![arckhe-apipxinter — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-apipxinter/public/)
+[![arckhe-apipxinter — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-apipxinter/guia/)
 
 # 🏦 Simulador de API Pix - Banco Inter
 
